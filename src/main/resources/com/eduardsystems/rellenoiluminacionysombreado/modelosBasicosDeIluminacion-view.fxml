@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="anchorPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.eduardsystems.rellenoiluminacionysombreado.controller.ModelosBasicosDeIluminacionController">
+   <children>
+      <Label fx:id="lblModelos" layoutX="145.0" layoutY="14.0" prefHeight="34.0" prefWidth="309.0" text=" Modelos básicos de iluminación" textAlignment="CENTER" textFill="#ff5900" wrapText="true">
+         <font>
+            <Font name="System Bold" size="20.0" />
+         </font></Label>
+      <Button fx:id="btnLuzAmb" layoutX="16.0" layoutY="105.0" mnemonicParsing="false" onAction="#onLuzAmb" prefHeight="26.0" prefWidth="101.0" style="-fx-background-color: #ffc182;" text="Luz ambiental">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font></Button>
+      <Button fx:id="btnLuzEsp" layoutX="15.0" layoutY="269.0" mnemonicParsing="false" onAction="#onLuzEsp" prefHeight="26.0" prefWidth="102.0" style="-fx-background-color: #ffc182;" text="Luz especular">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font></Button>
+      <Button fx:id="btnLuzDif" layoutX="15.0" layoutY="187.0" mnemonicParsing="false" onAction="#onLuzDif" prefHeight="26.0" prefWidth="102.0" style="-fx-background-color: #ffc182;" text="Luz difusa" />
+      <Button fx:id="btnLimpiar" layoutX="274.0" layoutY="361.0" mnemonicParsing="false" onAction="#onLimpiar" style="-fx-background-color: #FFD218;" text="Limpiar">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font></Button>
+      <Button fx:id="btnVolver" layoutX="536.0" layoutY="361.0" mnemonicParsing="false" onAction="#onVolver" style="-fx-background-color: #FFA113;" text="Volver">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font></Button>
+   </children>
+</AnchorPane>
